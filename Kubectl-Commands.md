@@ -5,3 +5,6 @@
 
 2. View the current context the kubectl pointing
 `kubectl config current-context`
+
+3. Change the context with kubectl command
+`kubectl config change-context valid_context_name`
