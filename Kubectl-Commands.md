@@ -31,3 +31,16 @@
 
 
 _Above command is just for reference and login to kubernetes containers is anti-pattern activity and not recommended_
+
+
+# DELETION OF PODS
+
+1. Delete the pods  in your cluster
+`kubectl delete pod <pod-name>`
+
+2. Delete the Services
+`kubectl delete svc`
+
+3. Delete the Pods
+`kubectl delete pods`
+
