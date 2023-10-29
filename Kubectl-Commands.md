@@ -1,3 +1,14 @@
+# GET CLUSTER DETAILS
+
+1. View the cluster namespaces
+`kubectl get namespaces`
+
+2. View more details on namespace
+`kubectl describe ns default`
+
+3. Retrieve information from all namespaces
+`kubectl get svc --all-namespaces`
+
 # CLUSTER CONTEXT COMMANDS
 
 1. View the current kube configuration details _sesitive data will be redacted_
