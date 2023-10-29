@@ -8,3 +8,18 @@
 
 3. Change the context with kubectl command
 `kubectl config use-context valid_context_name`
+
+
+# POD EXECUTION COMMANDS
+
+1. Apply the POD manifest
+`kubectl apply -f pad.yaml`
+
+2. Get the status of PODS
+`kubectl get pods <pod-name> -o yaml`
+
+3. PODS introspection with kubectl describe
+`kubectl describe pods <pod-name>`
+
+4. introspect the container logs
+`kubectl logs <pod-name> --container <container-name>`
