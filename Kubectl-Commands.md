@@ -60,4 +60,10 @@ _Above command is just for reference and login to kubernetes containers is anti-
 1. Set the kubeconfig to run all kubectl commands against one Namespace
 `kubectl config set-context --current --namespace <name>`
 
-2. 
+# DEPLOY COMMANDS
+
+1. Get the status of deployment
+`kubectl get deploy <deployment-name>`
+
+`kubectl describe deploy <deploy-name>`
+
