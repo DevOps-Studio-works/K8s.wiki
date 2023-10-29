@@ -23,3 +23,9 @@
 
 4. introspect the container logs
 `kubectl logs <pod-name> --container <container-name>`
+
+## POD CONTAINER LOGIN COMMAND
+
+1. Login to the container shell
+`kubectl exec -it <pod-name> --container <container-name> -- sh`
+_Above command is just for reference and login to kubernetes containers is anti-pattern activity and not recommended_
