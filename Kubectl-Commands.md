@@ -55,3 +55,9 @@ _Above command is just for reference and login to kubernetes containers is anti-
 3. Delete the Pods
 `kubectl delete pods`
 
+# Namespace Commands
+
+1. Set the kubeconfig to run all kubectl commands against one Namespace
+`kubectl config set-context --current --namespace <name>`
+
+2. 
