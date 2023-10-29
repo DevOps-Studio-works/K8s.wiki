@@ -10,7 +10,7 @@
 `kubectl config use-context valid_context_name`
 
 
-# POD EXECUTION COMMANDS
+# POD EXECUTION & INTROSPECTION COMMANDS
 
 1. Apply the POD manifest
 `kubectl apply -f pad.yaml`
