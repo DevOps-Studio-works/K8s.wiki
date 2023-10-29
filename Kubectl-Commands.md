@@ -83,3 +83,6 @@ _Above command is just for reference and login to kubernetes containers is anti-
 
 `kubectl describe deploy <deploy-name>`
 
+2. Verify Replica sets
+
+`kubectl get rs`
