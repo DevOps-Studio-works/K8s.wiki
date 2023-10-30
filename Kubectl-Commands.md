@@ -94,3 +94,7 @@ _Above command is just for reference and login to kubernetes containers is anti-
 kubectl scale deploy <deploy-name> --replica <number>
 
 but above method is imperative and the K8s always prefer the Declarative way of doing things.
+
+2. Watch the rollout status after re-deploy the replica
+
+kubectl rollout status deployment <deploy-name>
