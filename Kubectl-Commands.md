@@ -87,7 +87,7 @@ _Above command is just for reference and login to kubernetes containers is anti-
 
 `kubectl get rs`
 
-# SCALING OPERATIONS
+# SCALING & ROLLOUT OPERATIONS
 
 1. Scale the replicas with kubectl
 
@@ -104,4 +104,12 @@ but above method is imperative and the K8s always prefer the Declarative way of 
 `kubectl rollout pause deploy <deploy-name>`
 
 `kubectl rollout resume deploy <deploy-name>`
+
+4. Rollout history 
+
+`kubectl rollout history deployment <deploy-name>`
+
+5. Make a roll back operation to previous version
+
+`kubectl rollout undo deployment <deployname> --to-revision=1`
 
