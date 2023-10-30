@@ -98,3 +98,10 @@ but above method is imperative and the K8s always prefer the Declarative way of 
 2. Watch the rollout status after re-deploy the replica
 
 `kubectl rollout status deployment <deploy-name>`
+
+3. Pause and resuming rollouts
+
+`kubectl rollout pause deploy <deploy-name>`
+
+`kubectl rollout resume deploy <deploy-name>`
+
