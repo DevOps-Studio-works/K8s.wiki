@@ -86,3 +86,11 @@ _Above command is just for reference and login to kubernetes containers is anti-
 2. Verify Replica sets
 
 `kubectl get rs`
+
+# SCALING OPERATIONS
+
+1. Scale the replicas with kubectl
+
+kubectl scale deploy <deploy-name> --replica <number>
+
+but above method is imperative and the K8s always prefer the Declarative way of doing things.
